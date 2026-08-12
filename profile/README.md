@@ -1,20 +1,27 @@
 # turkraft();
 
-Backend development — Spring, JVM, databases, APIs. We build the libraries and tools we use every day.
+Spring and JVM backend. Open source tools we use ourselves.
 
 ## Open source
 
-**[Spring Filter](https://github.com/turkraft/springfilter)** — Dynamic query filtering for Spring Boot. Filter JPA, MongoDB, and in-memory collections with a simple expression language. 300+ stars.
+### [Spring Filter](https://github.com/turkraft/springfilter)
 
-Also available in the JavaScript ecosystem:
+Dynamic filtering for Spring applications.
 
-| Package | | Description |
-|---|---|---|
-| [FilterKit](https://github.com/turkraft/filterkit) | [![npm](https://img.shields.io/npm/v/@turkraft/filterkit)](https://www.npmjs.com/package/@turkraft/filterkit) | Core library — filter arrays, build queries, parse expressions |
-| [TanStack Table](https://github.com/turkraft/filterkit-tanstack) | [![npm](https://img.shields.io/npm/v/@turkraft/filterkit-tanstack)](https://www.npmjs.com/package/@turkraft/filterkit-tanstack) | Column filters → Spring Filter |
-| [react-querybuilder](https://github.com/turkraft/filterkit-querybuilder) | [![npm](https://img.shields.io/npm/v/@turkraft/filterkit-querybuilder)](https://www.npmjs.com/package/@turkraft/filterkit-querybuilder) | Visual query builder → Spring Filter |
-| [Prisma](https://github.com/turkraft/filterkit-prisma) | [![npm](https://img.shields.io/npm/v/@turkraft/filterkit-prisma)](https://www.npmjs.com/package/@turkraft/filterkit-prisma) | Filter expressions → Prisma where clauses |
-| [Drizzle](https://github.com/turkraft/filterkit-drizzle) | [![npm](https://img.shields.io/npm/v/@turkraft/filterkit-drizzle)](https://www.npmjs.com/package/@turkraft/filterkit-drizzle) | Filter expressions → Drizzle where clauses |
+Pass filter expressions through your API and apply them to JPA, MongoDB, or in-memory collections.
+
+### [FilterKit](https://github.com/turkraft/filterkit)
+
+The JavaScript / TypeScript side of the same idea.
+
+FilterKit parses filter expressions and provides integrations for:
+
+* [TanStack Table](https://github.com/turkraft/filterkit-tanstack)
+* [React Query Builder](https://github.com/turkraft/filterkit-querybuilder)
+* [Prisma](https://github.com/turkraft/filterkit-prisma)
+* [Drizzle](https://github.com/turkraft/filterkit-drizzle)
+
+More libraries and integrations as we need them.
 
 ---
 
